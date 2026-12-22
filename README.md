@@ -23,8 +23,8 @@ devtools git-status .
 
 ## Development
 ```bash
-python -m pip install -e . pytest
-pytest
+python -m pip install -e ".[test]"
+python -m pytest
 ```
 
 The toolkit uses the standard library and does not modify repositories or run destructive commands.
@@ -34,3 +34,7 @@ Dependency inspection, safe cleanup previews, branch summaries, and an extensibl
 
 ## License
 MIT. See [LICENSE](LICENSE).
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development and bug-report guidance.
